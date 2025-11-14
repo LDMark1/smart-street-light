@@ -3,8 +3,8 @@
 
 // Update these with values suitable for your network.
 
-const char* ssid = "tobby";
-const char* password = "ahmad121";
+const char* ssid = "your_wifi";
+const char* password = "your_password";
 const char* mqtt_server = "91.121.93.94";  // test.mosquitto.org
 
 WiFiClient espClient;
